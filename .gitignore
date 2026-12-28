@@ -1,0 +1,31 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+
+# Large datasets - do not upload
+data/videos/*
+data/images/*
+data/labels/*
+
+# Keep folder structure
+!data/images/.gitkeep
+!data/videos/.gitkeep
+!data/labels/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep

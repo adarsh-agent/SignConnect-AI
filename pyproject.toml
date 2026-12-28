@@ -1,0 +1,20 @@
+[project]
+name = "siginconnect-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Adarsh Mishra", email = "cse.240840131002@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "opencv-python>=5.1.0.95",
+]
+
+[project.scripts]
+siginconnect-ai = "siginconnect_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
